@@ -1,0 +1,415 @@
+{
+  "nodes": [
+    {
+      "id": "root",
+      "label": "",
+      "url": "/",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "navigation",
+      "label": "Навигация",
+      "url": "/",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "dynamic",
+      "label": "Динамические сайты",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "projects",
+      "label": "Списки проектов",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "misc",
+      "label": "Всякое",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "other",
+      "label": "Другое",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "educational",
+      "label": "Учебное",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "games",
+      "label": "Игры",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "trash",
+      "label": "Хлам",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "/",
+      "label": "Root",
+      "url": "/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "graph",
+      "label": "Graph",
+      "url": "/graph",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "demoscene",
+      "label": "Demoscene",
+      "url": "/demoscene/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "counter",
+      "label": "Counter",
+      "url": "/counter",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "msg",
+      "label": "Msg",
+      "url": "/msg",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "canvas",
+      "label": "Canvas",
+      "url": "/canvas/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "claw",
+      "label": "Claw",
+      "url": "/claw/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "stats",
+      "label": "Stats",
+      "url": "/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "tauceti",
+      "label": "TauCeti",
+      "url": "/tauceti",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "projects_node",
+      "label": "Projects",
+      "url": "/projects",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "timecount",
+      "label": "TimeCount",
+      "url": "/time-count",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "rps",
+      "label": "RockPaperScissors",
+      "url": "/rock-paper-scissors",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "keyboard-editor",
+      "label": "keyboard-editor",
+      "url": "/keyboard-question-editor",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "collatz",
+      "label": "3n+1",
+      "url": "/3nplus1",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "ascii",
+      "label": "Web ASCII",
+      "url": "/web-ascii",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "stagenumber",
+      "label": "StageNumber",
+      "url": "/stagenumber/",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "stagelast",
+      "label": "StageLast",
+      "url": "/stagelast",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "keyboard",
+      "label": "Keyboard",
+      "url": "/keyboard",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "chests",
+      "label": "ChestCollection",
+      "url": "/chest-collection",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "kbd-q",
+      "label": "KeyboardQuestion",
+      "url": "/keyboard-question",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "planets",
+      "label": "Planets",
+      "url": "/planets/",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "libroll",
+      "label": "Libroll",
+      "url": "/libroll",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "20lines",
+      "label": "20lines",
+      "url": "/20lines",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "points",
+      "label": "Points",
+      "url": "/points",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "web-game",
+      "label": "Web Game",
+      "url": "/web-game",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "button",
+      "label": "Button",
+      "url": "/button",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    }
+  ],
+  "edges": [
+    {
+      "from": "root",
+      "to": "navigation"
+    },
+    {
+      "from": "root",
+      "to": "dynamic"
+    },
+    {
+      "from": "root",
+      "to": "projects"
+    },
+    {
+      "from": "root",
+      "to": "misc"
+    },
+    {
+      "from": "root",
+      "to": "other"
+    },
+    {
+      "from": "root",
+      "to": "educational"
+    },
+    {
+      "from": "root",
+      "to": "games"
+    },
+    {
+      "from": "root",
+      "to": "trash"
+    },
+    {
+      "from": "navigation",
+      "to": "/"
+    },
+    {
+      "from": "navigation",
+      "to": "graph"
+    },
+    {
+      "from": "dynamic",
+      "to": "demoscene"
+    },
+    {
+      "from": "dynamic",
+      "to": "counter"
+    },
+    {
+      "from": "dynamic",
+      "to": "msg"
+    },
+    {
+      "from": "dynamic",
+      "to": "canvas"
+    },
+    {
+      "from": "projects",
+      "to": "claw"
+    },
+    {
+      "from": "projects",
+      "to": "tauceti"
+    },
+    {
+      "from": "projects",
+      "to": "projects_node"
+    },
+    {
+      "from": "misc",
+      "to": "timecount"
+    },
+    {
+      "from": "misc",
+      "to": "rps"
+    },
+    {
+      "from": "misc",
+      "to": "keyboard-editor"
+    },
+    {
+      "from": "misc",
+      "to": "ascii"
+    },
+    {
+      "from": "misc",
+      "to": "stagenumber"
+    },
+    {
+      "from": "misc",
+      "to": "stagelast"
+    },
+    {
+      "from": "misc",
+      "to": "keyboard"
+    },
+    {
+      "from": "misc",
+      "to": "chests"
+    },
+    {
+      "from": "other",
+      "to": "stats"
+    },
+    {
+      "from": "educational",
+      "to": "kbd-q"
+    },
+    {
+      "from": "educational",
+      "to": "planets"
+    },
+    {
+      "from": "educational",
+      "to": "libroll"
+    },
+    {
+      "from": "games",
+      "to": "points"
+    },
+    {
+      "from": "games",
+      "to": "web-game"
+    },
+    {
+      "from": "trash",
+      "to": "collatz"
+    },
+    {
+      "from": "trash",
+      "to": "20lines"
+    },
+    {
+      "from": "trash",
+      "to": "button"
+    }
+  ]
+}
