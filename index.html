@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Network Graph</title>
+    <style>
+        :root {
+            --bg: #1A1B26;
+            --text: #A9B1D6;
+            --active-bg: #A855F7;
+            --active-border: #C084FC;
+            --inactive-bg: #2F3549;
+            --inactive-border: #444B6A;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background: var(--bg);
+        }
+
+        #graph {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div id="graph"></div>
+
+    <script src="https://unpkg.com/vis-network@9.1.2/standalone/umd/vis-network.min.js"></script>
+
+    <script>
+        const nodesData = [
+            { id: 'root', label: 'Graph', url: '/', shape: 'dot', size: 40, active: true },
+            { id: 'dynamic', label: 'Динамические сайты', shape: 'dot', size: 32, active: false },
+            { id: 'projects', label: 'Списки проектов', shape: 'dot', size: 32, active: false },
+            { id: 'misc', label: 'Всякое', shape: 'dot', size: 32, active: false },
+            { id: 'other', label: 'Другое', shape: 'dot', size: 32, active: false },
+            { id: 'educational', label: 'Учебное', shape: 'dot', size: 32, active: false },
+            { id: 'demoscene', label: 'Demoscene', url: '/demoscene/', shape: 'dot', active: true },
+            { id: 'counter', label: 'Counter', url: '/counter', shape: 'dot', active: false },
+            { id: 'msg', label: 'Msg', url: '/msg', shape: 'dot', active: false },
+            { id: 'canvas', label: 'Canvas', url: '/canvas/', shape: 'dot', active: true },
+            { id: 'claw', label: 'Claw', url: '/claw/', shape: 'dot', active: true },
+            { id: 'stats', label: 'Stats', url: '/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/', shape: 'dot', active: true },
+            { id: 'tauceti', label: 'TauCeti', url: '/tauceti', shape: 'dot', active: false },
+            { id: 'projects_node', label: 'Projects', url: '/projects', shape: 'dot', active: false },
+            { id: 'timecount', label: 'TimeCount', url: '/time-count', shape: 'dot', active: false },
+            { id: 'rps', label: 'RockPaperScissors', url: '/rock-paper-scissors', shape: 'dot', active: false },
+            { id: 'keyboard-editor', label: 'keyboard-editor', url: '/keyboard-question-editor', shape: 'dot', active: false },
+            { id: 'collatz', label: '3n+1', url: '/3nplus1', shape: 'dot', active: false },
+            { id: 'ascii', label: 'Web ASCII', url: '/web-ascii', shape: 'dot', active: false },
+            { id: 'stagenumber', label: 'StageNumber', url: '/stagenumber/', shape: 'dot', active: false },
+            { id: 'stagelast', label: 'StageLast', url: '/stagelast', shape: 'dot', active: false },
+            { id: 'keyboard', label: 'Keyboard', url: '/keyboard', shape: 'dot', active: false },
+            { id: 'chests', label: 'ChestCollection', url: 'https://catalyst-42.github.io/chest-collection/index_eng.html', shape: 'dot', active: false },
+            { id: 'kbd-q', label: 'KeyboardQuestion', url: 'https://keyboard-question.vercel.app/', shape: 'dot', active: false },
+            { id: 'kbd-api', label: 'KeyboardQuestion API', url: '/keyboard-question-backend/api/', shape: 'dot', active: false },
+            { id: 'planets', label: 'Planets', url: '/planets/', shape: 'dot', active: false },
+            { id: 'libroll', label: 'Libroll', url: 'https://libroll-client.vercel.app', shape: 'dot', active: false }
+        ];
+
+        const edgesData = [
+            { from: 'root', to: 'dynamic' },
+            { from: 'root', to: 'projects' },
+            { from: 'root', to: 'misc' },
+            { from: 'root', to: 'other' },
+            { from: 'root', to: 'educational' },
+            { from: 'dynamic', to: 'demoscene' },
+            { from: 'dynamic', to: 'counter' },
+            { from: 'dynamic', to: 'msg' },
+            { from: 'dynamic', to: 'canvas' },
+            { from: 'projects', to: 'claw' },
+            { from: 'projects', to: 'tauceti' },
+            { from: 'projects', to: 'projects_node' },
+            { from: 'misc', to: 'timecount' },
+            { from: 'misc', to: 'rps' },
+            { from: 'misc', to: 'keyboard-editor' },
+            { from: 'misc', to: 'collatz' },
+            { from: 'misc', to: 'ascii' },
+            { from: 'misc', to: 'stagenumber' },
+            { from: 'misc', to: 'stagelast' },
+            { from: 'misc', to: 'keyboard' },
+            { from: 'misc', to: 'chests' },
+            { from: 'other', to: 'stats' },
+            { from: 'educational', to: 'kbd-q' },
+            { from: 'educational', to: 'kbd-api' },
+            { from: 'educational', to: 'planets' },
+            { from: 'educational', to: 'libroll' }
+        ];
+
+        nodesData.forEach(node => {
+            if (node.active) {
+                node.color = {
+                    background: '#A855F7',
+                    border: '#C084FC'
+                };
+            } else {
+                node.color = {
+                    background: '#2F3549',
+                    border: '#444B6A'
+                };
+                node.url = null;
+            }
+        });
+
+        const nodes = new vis.DataSet(nodesData);
+        const edges = new vis.DataSet(edgesData);
+
+        const options = {
+            nodes: {
+                font: { size: 11, color: '#A9B1D6', face: 'monospace' },
+                borderWidth: 1,
+                size: 22
+            },
+            edges: {
+                color: '#444B6A',
+                width: 1.5,
+                dashes: true,
+                arrows: { to: { enabled: false } }
+            },
+            physics: {
+                enabled: true,
+                stabilization: true,
+                solver: 'barnesHut',
+                barnesHut: { gravitationalConstant: -2000, centralGravity: 0.3, springLength: 150 }
+            },
+            interaction: { hover: true, tooltipDelay: 200 }
+        };
+
+        const container = document.getElementById('graph');
+        const network = new vis.Network(container, { nodes, edges }, options);
+
+        network.on('click', function(params) {
+            if (params.nodes.length > 0) {
+                const nodeId = params.nodes[0];
+                const node = nodes.get(nodeId);
+                if (node && node.url && node.active) {
+                    window.location.href = node.url;
+                }
+            }
+        });
+    </script>
+</body>
+</html>
