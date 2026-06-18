@@ -10,64 +10,64 @@
     },
     {
       "id": "navigation",
-      "label": "Навигация",
+      "label": "navigation",
       "url": "/",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
+      "id": "statistics",
+      "label": "statistics",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
       "id": "dynamic",
-      "label": "Динамические сайты",
+      "label": "dynamic",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
       "id": "projects",
-      "label": "Списки проектов",
-      "shape": "dot",
-      "active": false,
-      "level": 1
-    },
-    {
-      "id": "misc",
-      "label": "Всякое",
+      "label": "projects",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
       "id": "other",
-      "label": "Другое",
+      "label": "other",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
       "id": "educational",
-      "label": "Учебное",
+      "label": "educational",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
       "id": "games",
-      "label": "Игры",
+      "label": "games",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
       "id": "trash",
-      "label": "Хлам",
+      "label": "trash",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
       "id": "/",
-      "label": "Root",
+      "label": "root",
       "url": "/",
       "shape": "dot",
       "active": true,
@@ -75,7 +75,7 @@
     },
     {
       "id": "graph",
-      "label": "Graph",
+      "label": "graph",
       "url": "/graph",
       "shape": "dot",
       "active": true,
@@ -83,7 +83,7 @@
     },
     {
       "id": "demoscene",
-      "label": "Demoscene",
+      "label": "demoscene",
       "url": "/demoscene/",
       "shape": "dot",
       "active": true,
@@ -91,7 +91,7 @@
     },
     {
       "id": "counter",
-      "label": "Counter",
+      "label": "counter",
       "url": "/counter",
       "shape": "dot",
       "active": true,
@@ -99,7 +99,7 @@
     },
     {
       "id": "msg",
-      "label": "Msg",
+      "label": "msg",
       "url": "/msg",
       "shape": "dot",
       "active": false,
@@ -107,7 +107,7 @@
     },
     {
       "id": "canvas",
-      "label": "Canvas",
+      "label": "canvas",
       "url": "/canvas/",
       "shape": "dot",
       "active": true,
@@ -115,7 +115,7 @@
     },
     {
       "id": "claw",
-      "label": "Claw",
+      "label": "claw",
       "url": "/claw/",
       "shape": "dot",
       "active": true,
@@ -123,7 +123,7 @@
     },
     {
       "id": "stats",
-      "label": "Stats",
+      "label": "stats",
       "url": "/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/",
       "shape": "dot",
       "active": true,
@@ -131,39 +131,39 @@
     },
     {
       "id": "tauceti",
-      "label": "TauCeti",
+      "label": "tauceti",
       "url": "/tauceti",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
       "id": "projects_node",
-      "label": "Projects",
+      "label": "projects",
       "url": "/projects",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
-      "id": "timecount",
-      "label": "TimeCount",
+      "id": "time-count",
+      "label": "time-count",
       "url": "/time-count",
       "shape": "dot",
       "active": false,
       "level": 2
     },
     {
-      "id": "rps",
-      "label": "RockPaperScissors",
+      "id": "rock-paper-scissors",
+      "label": "rock-paper-scissors",
       "url": "/rock-paper-scissors",
       "shape": "dot",
       "active": false,
       "level": 2
     },
     {
-      "id": "keyboard-editor",
-      "label": "keyboard-editor",
+      "id": "keyboard-question-editor",
+      "label": "keyboard-question-editor",
       "url": "/keyboard-question-editor",
       "shape": "dot",
       "active": false,
@@ -179,7 +179,7 @@
     },
     {
       "id": "ascii",
-      "label": "Web ASCII",
+      "label": "web ascii",
       "url": "/web-ascii",
       "shape": "dot",
       "active": true,
@@ -187,7 +187,7 @@
     },
     {
       "id": "stagenumber",
-      "label": "StageNumber",
+      "label": "stagenumber",
       "url": "/stagenumber/",
       "shape": "dot",
       "active": false,
@@ -195,15 +195,15 @@
     },
     {
       "id": "stagelast",
-      "label": "StageLast",
+      "label": "stagelast",
       "url": "/stagelast",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
       "id": "keyboard",
-      "label": "Keyboard",
+      "label": "keyboard",
       "url": "/keyboard",
       "shape": "dot",
       "active": true,
@@ -211,15 +211,15 @@
     },
     {
       "id": "chests",
-      "label": "ChestCollection",
+      "label": "chest-collection",
       "url": "/chest-collection",
       "shape": "dot",
       "active": true,
       "level": 2
     },
     {
-      "id": "kbd-q",
-      "label": "KeyboardQuestion",
+      "id": "keyboard-question",
+      "label": "keyboard-question",
       "url": "/keyboard-question",
       "shape": "dot",
       "active": false,
@@ -227,15 +227,15 @@
     },
     {
       "id": "planets",
-      "label": "Planets",
+      "label": "planets",
       "url": "/planets/",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
       "id": "libroll",
-      "label": "Libroll",
+      "label": "libroll",
       "url": "/libroll",
       "shape": "dot",
       "active": false,
@@ -251,7 +251,7 @@
     },
     {
       "id": "points",
-      "label": "Points",
+      "label": "points",
       "url": "/points",
       "shape": "dot",
       "active": true,
@@ -259,7 +259,7 @@
     },
     {
       "id": "web-game",
-      "label": "Web Game",
+      "label": "web game",
       "url": "/web-game",
       "shape": "dot",
       "active": true,
@@ -267,7 +267,7 @@
     },
     {
       "id": "button",
-      "label": "Button",
+      "label": "button",
       "url": "/button",
       "shape": "dot",
       "active": true,
@@ -289,10 +289,6 @@
     },
     {
       "from": "root",
-      "to": "misc"
-    },
-    {
-      "from": "root",
       "to": "other"
     },
     {
@@ -305,6 +301,10 @@
     },
     {
       "from": "root",
+      "to": "statistics"
+    },
+    {
+      "from": "root",
       "to": "trash"
     },
     {
@@ -314,6 +314,10 @@
     {
       "from": "navigation",
       "to": "graph"
+    },
+    {
+      "from": "statistics",
+      "to": "stats"
     },
     {
       "from": "dynamic",
@@ -344,44 +348,40 @@
       "to": "projects_node"
     },
     {
-      "from": "misc",
-      "to": "timecount"
-    },
-    {
-      "from": "misc",
-      "to": "rps"
-    },
-    {
-      "from": "misc",
-      "to": "keyboard-editor"
-    },
-    {
-      "from": "misc",
-      "to": "ascii"
-    },
-    {
-      "from": "misc",
-      "to": "stagenumber"
-    },
-    {
-      "from": "misc",
-      "to": "stagelast"
-    },
-    {
-      "from": "misc",
-      "to": "keyboard"
-    },
-    {
-      "from": "misc",
-      "to": "chests"
+      "from": "other",
+      "to": "time-count"
     },
     {
       "from": "other",
-      "to": "stats"
+      "to": "rock-paper-scissors"
+    },
+    {
+      "from": "other",
+      "to": "keyboard-question-editor"
+    },
+    {
+      "from": "other",
+      "to": "ascii"
+    },
+    {
+      "from": "other",
+      "to": "stagenumber"
+    },
+    {
+      "from": "other",
+      "to": "stagelast"
+    },
+    {
+      "from": "other",
+      "to": "keyboard"
+    },
+    {
+      "from": "other",
+      "to": "chests"
     },
     {
       "from": "educational",
-      "to": "kbd-q"
+      "to": "keyboard-question"
     },
     {
       "from": "educational",
