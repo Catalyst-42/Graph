@@ -45,11 +45,32 @@
       "level": 1
     },
     {
+      "id": "collections",
+      "label": "collections",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
       "id": "educational",
       "label": "educational",
       "shape": "dot",
       "active": false,
       "level": 1
+    },
+    {
+      "id": "keyboard-question",
+      "label": "keyboard-question",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "libroll",
+      "label": "libroll",
+      "shape": "dot",
+      "active": false,
+      "level": 2
     },
     {
       "id": "games",
@@ -146,11 +167,19 @@
       "level": 2
     },
     {
+      "id": "greedly",
+      "label": "greedly",
+      "url": "/greedly",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
       "id": "time-count",
       "label": "time-count",
       "url": "/time-count",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
@@ -158,15 +187,15 @@
       "label": "rock-paper-scissors",
       "url": "/rock-paper-scissors",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
       "id": "keyboard-question-editor",
-      "label": "keyboard-question-editor",
+      "label": "editor",
       "url": "/keyboard-question-editor",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
@@ -190,7 +219,7 @@
       "label": "stagenumber",
       "url": "/stagenumber/",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
@@ -218,11 +247,11 @@
       "level": 2
     },
     {
-      "id": "keyboard-question",
-      "label": "keyboard-question",
-      "url": "/keyboard-question",
+      "id": "warriors",
+      "label": "warriors",
+      "url": "/warriors",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
@@ -234,11 +263,43 @@
       "level": 2
     },
     {
-      "id": "libroll",
-      "label": "libroll",
-      "url": "/libroll",
+      "id": "web-study",
+      "label": "web-study",
+      "url": "/web-study",
       "shape": "dot",
-      "active": false,
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "keyboard-question-backend",
+      "label": "backend",
+      "url": "/keyboard-question-backend",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "keyboard-question-frontend",
+      "label": "frontend",
+      "url": "/keyboard-question-frontend",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "libroll-client",
+      "label": "client",
+      "url": "/libroll-client",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "libroll-server",
+      "label": "server",
+      "url": "/libroll-server",
+      "shape": "dot",
+      "active": true,
       "level": 2
     },
     {
@@ -293,7 +354,15 @@
     },
     {
       "from": "root",
+      "to": "collections"
+    },
+    {
+      "from": "root",
       "to": "educational"
+    },
+    {
+      "from": "educational",
+      "to": "keyboard-question"
     },
     {
       "from": "root",
@@ -349,14 +418,14 @@
     },
     {
       "from": "other",
-      "to": "time-count"
+      "to": "greedly"
     },
     {
       "from": "other",
       "to": "rock-paper-scissors"
     },
     {
-      "from": "other",
+      "from": "keyboard-question",
       "to": "keyboard-question-editor"
     },
     {
@@ -376,12 +445,32 @@
       "to": "keyboard"
     },
     {
-      "from": "other",
+      "from": "collections",
       "to": "chests"
     },
     {
+      "from": "collections",
+      "to": "warriors"
+    },
+    {
+      "from": "keyboard-question",
+      "to": "keyboard-question-backend"
+    },
+    {
+      "from": "keyboard-question",
+      "to": "keyboard-question-frontend"
+    },
+    {
       "from": "educational",
-      "to": "keyboard-question"
+      "to": "libroll"
+    },
+    {
+      "from": "libroll",
+      "to": "libroll-client"
+    },
+    {
+      "from": "libroll",
+      "to": "libroll-server"
     },
     {
       "from": "educational",
@@ -389,7 +478,7 @@
     },
     {
       "from": "educational",
-      "to": "libroll"
+      "to": "web-study"
     },
     {
       "from": "games",
@@ -398,6 +487,10 @@
     {
       "from": "games",
       "to": "web-game"
+    },
+    {
+      "from": "trash",
+      "to": "time-count"
     },
     {
       "from": "trash",

@@ -18,9 +18,55 @@ foreach ($nodes as $n) {
 }
 
 $categories = [];
+
+function renderNodeListItem($nodeId, $nodesById, $edges, &$visited = [])
+{
+  if (!isset($nodesById[$nodeId]) || isset($visited[$nodeId])) {
+    return '';
+  }
+
+  $visited[$nodeId] = true;
+  $node = $nodesById[$nodeId];
+  $label = $node['label'] ?? $node['id'];
+  $display = $label ?: $nodeId;
+  $url = $node['url'] ?? null;
+  $active = $node['active'] ?? false;
+
+  $children = [];
+  foreach ($edges as $edge) {
+    if (($edge['from'] ?? null) == $nodeId) {
+      $childId = $edge['to'] ?? null;
+      if ($childId && isset($nodesById[$childId])) {
+        $children[] = $nodesById[$childId];
+      }
+    }
+  }
+
+  $html = '<li>';
+  if ($url && $active) {
+    $html .= '<a href="' . htmlspecialchars($url) . '">';
+    $html .= htmlspecialchars($display);
+    $html .= '</a>';
+  } else {
+    $html .= '<span>' . htmlspecialchars($display) . '</span>';
+  }
+
+  if (!empty($children)) {
+    $html .= '<ul>';
+    foreach ($children as $child) {
+      $html .= renderNodeListItem($child['id'], $nodesById, $edges, $visited);
+    }
+    $html .= '</ul>';
+  }
+
+  $html .= '</li>';
+  return $html;
+}
+
+$topLevelNodes = [];
 foreach ($nodes as $n) {
   if (isset($n['level']) && $n['level'] == 1) {
-    $categories[] = $n;
+    $topLevelNodes[] = $n;
   }
 }
 
@@ -34,7 +80,8 @@ ob_start();
   <meta charset="UTF-8">
   <title>Links</title>
   <style>
-    span, .muted {
+    span,
+    .muted {
       color: gray;
     }
   </style>
@@ -42,37 +89,8 @@ ob_start();
 
 <body>
   <ul>
-    <?php foreach ($categories as $c): ?>
-      <li>
-        <?php echo htmlspecialchars($c['label']); ?>
-        <ul>
-          <?php foreach ($edges as $e): ?>
-            <?php if ($e['from'] == $c['id']):
-              $to = $e['to'];
-
-              if (!isset($nodes_by_id[$to]))
-                continue;
-
-              $child = $nodes_by_id[$to];
-              $url = $child['url'] ?? null;
-              $active = $child['active'] ?? false;
-              $display = $child['label'] ?? $to;
-            ?>
-              <li>
-                <?php if ($url && $active): ?>
-                  <a href="<?php echo htmlspecialchars($url); ?>">
-                    <?php echo htmlspecialchars($display); ?>
-                  </a>
-                <?php else: ?>
-                  <span>
-                    <?php echo htmlspecialchars($display); ?>
-                  </span>
-                <?php endif; ?>
-              </li>
-            <?php endif; ?>
-          <?php endforeach; ?>
-        </ul>
-      </li>
+    <?php foreach ($topLevelNodes as $node): ?>
+      <?php echo renderNodeListItem($node['id'], $nodes_by_id, $edges); ?>
     <?php endforeach; ?>
   </ul>
 </body>
