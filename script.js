@@ -17,7 +17,7 @@ function applyNodeStyles(nodes) {
   const inactiveBorder = getCssVariable('--inactive-border');
 
   return nodes.map(node => {
-    const nodeSize = 24 / (node?.level || 1);
+    const nodeSize = 12;
     const styledNode = {
       ...node,
       size: nodeSize

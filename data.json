@@ -9,35 +9,6 @@
       "level": 2
     },
     {
-      "id": "navigation",
-      "label": "navigation",
-      "url": "/",
-      "shape": "dot",
-      "active": false,
-      "level": 1
-    },
-    {
-      "id": "statistics",
-      "label": "statistics",
-      "shape": "dot",
-      "active": false,
-      "level": 1
-    },
-    {
-      "id": "dynamic",
-      "label": "dynamic",
-      "shape": "dot",
-      "active": false,
-      "level": 1
-    },
-    {
-      "id": "projects",
-      "label": "projects",
-      "shape": "dot",
-      "active": false,
-      "level": 1
-    },
-    {
       "id": "other",
       "label": "other",
       "shape": "dot",
@@ -45,51 +16,73 @@
       "level": 1
     },
     {
-      "id": "collections",
-      "label": "collections",
+      "id": "flower",
+      "label": "flower",
+      "url": "/flower/",
       "shape": "dot",
-      "active": false,
-      "level": 1
-    },
-    {
-      "id": "educational",
-      "label": "educational",
-      "shape": "dot",
-      "active": false,
-      "level": 1
-    },
-    {
-      "id": "keyboard-question",
-      "label": "keyboard-question",
-      "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
-      "id": "libroll",
-      "label": "libroll",
+      "id": "ping",
+      "label": "ping",
+      "url": "/msg-season-1/ping.html",
       "shape": "dot",
-      "active": false,
+      "active": true,
       "level": 2
     },
     {
-      "id": "games",
-      "label": "games",
+      "id": "stats",
+      "label": "stats",
+      "url": "/grafana/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "year-2026",
+      "label": "2026",
       "shape": "dot",
       "active": false,
       "level": 1
     },
     {
-      "id": "trash",
-      "label": "trash",
+      "id": "sanvac",
+      "label": "sanvac",
+      "url": "/sanvac/",
       "shape": "dot",
-      "active": false,
-      "level": 1
+      "active": true,
+      "level": 2
     },
     {
-      "id": "/",
-      "label": "root",
-      "url": "/",
+      "id": "warriors",
+      "label": "warriors",
+      "url": "/warriors/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "canvas",
+      "label": "canvas",
+      "url": "/canvas/",
+      "shape": "dot",
+      "active": true,
+      "level": 2,
+      "alive": true
+    },
+    {
+      "id": "greedly",
+      "label": "greedly",
+      "url": "/greedly/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "rock-paper-scissors",
+      "label": "rock paper scissors",
+      "url": "/rock-paper-scissors/",
       "shape": "dot",
       "active": true,
       "level": 2
@@ -97,23 +90,7 @@
     {
       "id": "graph",
       "label": "graph",
-      "url": "/graph",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "demoscene",
-      "label": "demoscene",
-      "url": "/demoscene/",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "counter",
-      "label": "counter",
-      "url": "/counter",
+      "url": "/graph/",
       "shape": "dot",
       "active": true,
       "level": 2
@@ -121,15 +98,30 @@
     {
       "id": "msg",
       "label": "msg",
-      "url": "/msg",
+      "url": "/msg/",
       "shape": "dot",
       "active": false,
       "level": 2
     },
     {
-      "id": "canvas",
-      "label": "canvas",
-      "url": "/canvas/",
+      "id": "year-2025",
+      "label": "2025",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "time-count",
+      "label": "time count",
+      "url": "/time-count/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "20lines",
+      "label": "20lines",
+      "url": "/20lines/",
       "shape": "dot",
       "active": true,
       "level": 2
@@ -140,12 +132,113 @@
       "url": "/claw/",
       "shape": "dot",
       "active": true,
+      "level": 2,
+      "alive": true
+    },
+    {
+      "id": "keyboard-question",
+      "label": "keyboard question",
+      "shape": "dot",
+      "active": false,
       "level": 2
     },
     {
-      "id": "stats",
-      "label": "stats",
-      "url": "/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/",
+      "id": "keyboard-question-editor",
+      "label": "editor",
+      "url": "/keyboard-question-editor/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "keyboard-question-backend",
+      "label": "backend",
+      "url": "/keyboard-question-backend/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "keyboard-question-frontend",
+      "label": "frontend",
+      "url": "/keyboard-question-frontend/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "libroll",
+      "label": "libroll",
+      "shape": "dot",
+      "active": false,
+      "level": 2
+    },
+    {
+      "id": "libroll-client",
+      "label": "client",
+      "url": "/libroll-client/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "libroll-server",
+      "label": "server",
+      "url": "/libroll-server/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "mockup",
+      "label": "mockup",
+      "url": "/mockup/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "year-2024",
+      "label": "2024",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "librix",
+      "label": "librix",
+      "url": "/librix/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "lifetime",
+      "label": "lifetime",
+      "url": "/lifetime/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "3n+1",
+      "label": "3n+1",
+      "url": "/3nplus1/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "year-2023",
+      "label": "2023",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "planets",
+      "label": "planets",
+      "url": "/planets/",
       "shape": "dot",
       "active": true,
       "level": 2
@@ -153,63 +246,87 @@
     {
       "id": "tauceti",
       "label": "tauceti",
-      "url": "/tauceti",
+      "url": "/tauceti/",
       "shape": "dot",
       "active": true,
       "level": 2
     },
     {
-      "id": "projects_node",
+      "id": "keyboard",
+      "label": "keyboard",
+      "url": "/keyboard/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "year-2022",
+      "label": "2022",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "counter",
+      "label": "counter",
+      "url": "/counter/",
+      "shape": "dot",
+      "active": true,
+      "level": 2,
+      "alive": true
+    },
+    {
+      "id": "web-study",
+      "label": "web study",
+      "url": "/web-study/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "chest-collection",
+      "label": "chest collection",
+      "url": "/chest-collection/",
+      "shape": "dot",
+      "active": true,
+      "level": 2
+    },
+    {
+      "id": "projects",
       "label": "projects",
-      "url": "/projects",
+      "url": "/projects/",
       "shape": "dot",
       "active": true,
       "level": 2
     },
     {
-      "id": "greedly",
-      "label": "greedly",
-      "url": "/greedly",
+      "id": "year-2021",
+      "label": "2021",
+      "shape": "dot",
+      "active": false,
+      "level": 1
+    },
+    {
+      "id": "stagelast",
+      "label": "stagelast",
+      "url": "/stagelast/",
       "shape": "dot",
       "active": true,
       "level": 2
     },
     {
-      "id": "time-count",
-      "label": "time-count",
-      "url": "/time-count",
+      "id": "demoscene",
+      "label": "demoscene",
+      "url": "/demoscene/",
       "shape": "dot",
       "active": true,
-      "level": 2
+      "level": 2,
+      "alive": true
     },
     {
-      "id": "rock-paper-scissors",
-      "label": "rock-paper-scissors",
-      "url": "/rock-paper-scissors",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "keyboard-question-editor",
-      "label": "editor",
-      "url": "/keyboard-question-editor",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "collatz",
-      "label": "3n+1",
-      "url": "/3nplus1",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "ascii",
-      "label": "web ascii",
-      "url": "/web-ascii",
+      "id": "button",
+      "label": "button",
+      "url": "/button/",
       "shape": "dot",
       "active": true,
       "level": 2
@@ -223,97 +340,16 @@
       "level": 2
     },
     {
-      "id": "stagelast",
-      "label": "stagelast",
-      "url": "/stagelast",
+      "id": "year-2020",
+      "label": "2020",
       "shape": "dot",
-      "active": true,
-      "level": 2
+      "active": false,
+      "level": 1
     },
     {
-      "id": "keyboard",
-      "label": "keyboard",
-      "url": "/keyboard",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "chests",
-      "label": "chest-collection",
-      "url": "/chest-collection",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "warriors",
-      "label": "warriors",
-      "url": "/warriors",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "planets",
-      "label": "planets",
-      "url": "/planets/",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "web-study",
-      "label": "web-study",
-      "url": "/web-study",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "keyboard-question-backend",
-      "label": "backend",
-      "url": "/keyboard-question-backend",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "keyboard-question-frontend",
-      "label": "frontend",
-      "url": "/keyboard-question-frontend",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "libroll-client",
-      "label": "client",
-      "url": "/libroll-client",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "libroll-server",
-      "label": "server",
-      "url": "/libroll-server",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "20lines",
-      "label": "20lines",
-      "url": "/20lines",
-      "shape": "dot",
-      "active": true,
-      "level": 2
-    },
-    {
-      "id": "points",
-      "label": "points",
-      "url": "/points",
+      "id": "web-ascii",
+      "label": "web ascii",
+      "url": "/web-ascii/",
       "shape": "dot",
       "active": true,
       "level": 2
@@ -321,15 +357,15 @@
     {
       "id": "web-game",
       "label": "web game",
-      "url": "/web-game",
+      "url": "/web-game/",
       "shape": "dot",
       "active": true,
       "level": 2
     },
     {
-      "id": "button",
-      "label": "button",
-      "url": "/button",
+      "id": "points",
+      "label": "points",
+      "url": "/points/",
       "shape": "dot",
       "active": true,
       "level": 2
@@ -338,119 +374,75 @@
   "edges": [
     {
       "from": "root",
-      "to": "navigation"
-    },
-    {
-      "from": "root",
-      "to": "dynamic"
-    },
-    {
-      "from": "root",
-      "to": "projects"
-    },
-    {
-      "from": "root",
       "to": "other"
     },
     {
-      "from": "root",
-      "to": "collections"
+      "from": "other",
+      "to": "flower"
     },
     {
-      "from": "root",
-      "to": "educational"
+      "from": "other",
+      "to": "ping"
     },
     {
-      "from": "educational",
-      "to": "keyboard-question"
-    },
-    {
-      "from": "root",
-      "to": "games"
-    },
-    {
-      "from": "root",
-      "to": "statistics"
-    },
-    {
-      "from": "root",
-      "to": "trash"
-    },
-    {
-      "from": "navigation",
-      "to": "/"
-    },
-    {
-      "from": "navigation",
-      "to": "graph"
-    },
-    {
-      "from": "statistics",
+      "from": "other",
       "to": "stats"
     },
     {
-      "from": "dynamic",
-      "to": "demoscene"
+      "from": "root",
+      "to": "year-2026"
     },
     {
-      "from": "dynamic",
-      "to": "counter"
-    },
-    {
-      "from": "dynamic",
-      "to": "msg"
-    },
-    {
-      "from": "dynamic",
-      "to": "canvas"
-    },
-    {
-      "from": "projects",
-      "to": "claw"
-    },
-    {
-      "from": "projects",
-      "to": "tauceti"
-    },
-    {
-      "from": "projects",
-      "to": "projects_node"
-    },
-    {
-      "from": "other",
+      "from": "year-2026",
       "to": "greedly"
     },
     {
-      "from": "other",
+      "from": "year-2026",
+      "to": "sanvac"
+    },
+    {
+      "from": "year-2026",
+      "to": "warriors"
+    },
+    {
+      "from": "year-2026",
+      "to": "canvas"
+    },
+    {
+      "from": "year-2026",
+      "to": "graph"
+    },
+    {
+      "from": "year-2026",
+      "to": "msg"
+    },
+    {
+      "from": "year-2026",
+      "to": "time-count"
+    },
+    {
+      "from": "year-2026",
       "to": "rock-paper-scissors"
+    },
+    {
+      "from": "root",
+      "to": "year-2025"
+    },
+    {
+      "from": "year-2025",
+      "to": "20lines"
+    },
+    {
+      "from": "year-2025",
+      "to": "claw"
+    },
+    {
+      "from": "year-2025",
+      "to": "keyboard-question"
     },
     {
       "from": "keyboard-question",
       "to": "keyboard-question-editor"
-    },
-    {
-      "from": "other",
-      "to": "ascii"
-    },
-    {
-      "from": "other",
-      "to": "stagenumber"
-    },
-    {
-      "from": "other",
-      "to": "stagelast"
-    },
-    {
-      "from": "other",
-      "to": "keyboard"
-    },
-    {
-      "from": "collections",
-      "to": "chests"
-    },
-    {
-      "from": "collections",
-      "to": "warriors"
     },
     {
       "from": "keyboard-question",
@@ -461,7 +453,7 @@
       "to": "keyboard-question-frontend"
     },
     {
-      "from": "educational",
+      "from": "year-2025",
       "to": "libroll"
     },
     {
@@ -473,36 +465,96 @@
       "to": "libroll-server"
     },
     {
-      "from": "educational",
+      "from": "year-2025",
+      "to": "mockup"
+    },
+    {
+      "from": "root",
+      "to": "year-2024"
+    },
+    {
+      "from": "year-2024",
+      "to": "librix"
+    },
+    {
+      "from": "year-2024",
+      "to": "lifetime"
+    },
+    {
+      "from": "year-2024",
+      "to": "3n+1"
+    },
+    {
+      "from": "root",
+      "to": "year-2023"
+    },
+    {
+      "from": "year-2023",
       "to": "planets"
     },
     {
-      "from": "educational",
+      "from": "year-2023",
+      "to": "tauceti"
+    },
+    {
+      "from": "year-2023",
+      "to": "keyboard"
+    },
+    {
+      "from": "root",
+      "to": "year-2022"
+    },
+    {
+      "from": "year-2022",
+      "to": "counter"
+    },
+    {
+      "from": "year-2022",
       "to": "web-study"
     },
     {
-      "from": "games",
-      "to": "points"
+      "from": "year-2022",
+      "to": "chest-collection"
     },
     {
-      "from": "games",
+      "from": "year-2022",
+      "to": "projects"
+    },
+    {
+      "from": "root",
+      "to": "year-2021"
+    },
+    {
+      "from": "year-2021",
+      "to": "stagelast"
+    },
+    {
+      "from": "year-2021",
+      "to": "demoscene"
+    },
+    {
+      "from": "year-2021",
+      "to": "button"
+    },
+    {
+      "from": "year-2021",
+      "to": "stagenumber"
+    },
+    {
+      "from": "root",
+      "to": "year-2020"
+    },
+    {
+      "from": "year-2020",
+      "to": "web-ascii"
+    },
+    {
+      "from": "year-2020",
       "to": "web-game"
     },
     {
-      "from": "trash",
-      "to": "time-count"
-    },
-    {
-      "from": "trash",
-      "to": "collatz"
-    },
-    {
-      "from": "trash",
-      "to": "20lines"
-    },
-    {
-      "from": "trash",
-      "to": "button"
+      "from": "year-2020",
+      "to": "points"
     }
   ]
 }
