@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=PT+Mono&display=swap');
+
+body.black {
+    background: #121212;
+    color: #d4d4d4;
+
+    font-family: Courier, monospace;
+    padding: 16px;
+    margin: 16px;
+}
+
+/* Links */
+body.black a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+body.black a:hover {
+    color: #c4b5fd;
+}
+
+/* Muted */
+body.black .muted {
+    color: #666;
+}
+
+/* Tree output for terminal theme */
+body.black .tree-output {
+    font-family: 'PT Mono', Courier, monospace;
+    line-height: 1.4;
+    margin: 0;
+    white-space: pre;
+    color: #d4d4d4;
+}
+
+body.black .tree-output a {
+    color: #a78bfa;
+    text-decoration: none;
+}
+
+body.black .tree-output a:hover {
+    color: #c4b5fd;
+    text-decoration: underline;
+}
+
+body.black .tree-output .muted {
+    color: #666;
+}
+

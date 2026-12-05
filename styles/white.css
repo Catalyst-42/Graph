@@ -1,0 +1,53 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    min-height: 100%;
+}
+
+.right {
+    display: block;
+}
+
+.right > div + div {
+    margin-top: 1em;
+}
+
+.muted {
+    color: gray;
+}
+
+@media (max-width: 700px) {
+    .layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .right {
+        display: contents;
+    }
+
+    .right > div:first-child {
+        order: 1;
+    }
+
+    .years {
+        order: 2;
+        margin-top: 1em;
+    }
+
+    .right > div:last-child {
+        order: 3;
+        margin-top: 1em;
+    }
+
+    .years > ul,
+    .right > div > ul {
+        margin: 0;
+    }
+}
