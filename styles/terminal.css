@@ -46,7 +46,7 @@ body.terminal li {
 }
 
 body.terminal li > ul > li {
-    padding-left: 40px;
+    padding-left: 4ch;
 }
 
 body.terminal li > ul > li::before {
@@ -63,7 +63,7 @@ body.terminal li > ul > li:last-child::before {
 body.terminal li > ul > li > ul > li::before {
     content: '│   ├──';
     position: absolute;
-    left: -40px;
+    left: -4ch;
     color: var(--muted-color);
 }
 
@@ -82,7 +82,7 @@ body.terminal li > ul > li:last-child > ul > li:last-child::before {
 body.terminal li > ul > li > ul > li > ul > li::before {
     content: '│   │   ├──';
     position: absolute;
-    left: -80px;
+    left: -8ch;
     color: var(--muted-color);
 }
 
@@ -91,23 +91,29 @@ body.terminal li > ul > li > ul > li > ul > li:last-child::before {
 }
 
 body.terminal li > ul > li:last-child > ul > li > ul > li::before {
-    content: '\00a0\00a0\00a0\00a0│   ├──';
+    content: '\00a0\00a0\00a0\00a0│   ├──';
 }
 
 body.terminal li > ul > li:last-child > ul > li > ul > li:last-child::before {
-    content: '\00a0\00a0\00a0\00a0│   └──';
+    content: '\00a0\00a0\00a0\00a0│   └──';
 }
 
 body.terminal li > ul > li > ul > li:last-child > ul > li::before {
-    content: '│       ├──';
+    content: '│       ├──';
+    position: absolute;
+    left: -12ch;
+    color: var(--muted-color);
 }
 
 body.terminal li > ul > li > ul > li:last-child > ul > li:last-child::before {
-    content: '│       └──';
+    content: '│       └──';
 }
 
 body.terminal li > ul > li:last-child > ul > li:last-child > ul > li::before {
     content: '\00a0\00a0\00a0\00a0├──';
+    position: absolute;
+    left: -4ch;
+    color: var(--muted-color);
 }
 
 body.terminal li > ul > li:last-child > ul > li:last-child > ul > li:last-child::before {
