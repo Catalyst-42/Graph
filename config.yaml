@@ -1,5 +1,12 @@
 root:
-  theme: terminal
+  theme: tree
+  title: Tauceti
+
+alive:
+  - /canvas/
+  - /claw/
+  - /counter/
+  - /demoscene/
 
 projects:
   - title: "2026"
@@ -30,11 +37,11 @@ projects:
       - title: keyboard question
         children:
           - title: editor
-            # url: /keyboard-question-editor/
+            url: /keyboard-question-editor/
           - title: backend
-            # url: /keyboard-question-backend/
+            url: /keyboard-question-backend/
           - title: frontend
-            # url: /keyboard-question-frontend/
+            url: /keyboard-question-frontend/
       - title: libroll
         children:
           - title: client
@@ -92,12 +99,6 @@ projects:
         url: /web-game/
       - title: points
         url: /points/
-
-alive:
-  - /canvas/
-  - /claw/
-  - /counter/
-  - /demoscene/
 
 other:
   - title: internal

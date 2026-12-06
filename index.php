@@ -7,7 +7,8 @@ if (!$config) {
     exit('Invalid config');
 }
 
-$theme = $config['root']['theme'] ?? 'white';
+$theme = $config['root']['theme'] ?? 'base';
+$title = $config['root']['title'] ?? 'Projects';
 
 function renderList($items)
 {
@@ -16,7 +17,6 @@ function renderList($items)
     foreach ($items as $item) {
         $title = htmlspecialchars($item['title'] ?? '');
         $url = htmlspecialchars($item['url'] ?? '');
-        $text = htmlspecialchars($item['text'] ?? '');
 
         $html .= '<li>';
 
@@ -81,8 +81,10 @@ function findByUrl($items, $url)
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Projects</title>
-    <link rel="stylesheet" href="styles/white.css">
+
+    <title><?= htmlspecialchars($title) ?></title>
+
+    <link rel="stylesheet" href="styles/base.css">
     <link rel="stylesheet" href="styles/<?= htmlspecialchars($theme) ?>.css">
 </head>
 

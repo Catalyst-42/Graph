@@ -1,0 +1,46 @@
+html,
+body {
+    height: 100%;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    min-height: 100%;
+}
+
+.right {
+    display: block;
+}
+
+.muted {
+    color: gray;
+}
+
+@media (max-width: 700px) {
+    .layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .right {
+        display: contents;
+    }
+
+    .projects {
+        order: 2;
+    }
+
+    .right>div:first-child {
+        order: 1;
+    }
+
+    .years {
+        order: 3;
+    }
+
+    .right>div:last-child {
+        order: 4;
+    }
+}
