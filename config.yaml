@@ -16,13 +16,13 @@ projects:
       - title: sanvac
         url: /sanvac/
       - title: warriors
-        # url: /warriors/
+        url: /warriors/
       - title: canvas
-        # url: /canvas/
+        url: /canvas/
       - title: graph
         url: /graph/
       - title: msg
-        # url: /msg/
+        url: /msg/
       - title: time count
         url: /time-count/
       - title: rock paper scissors
@@ -106,6 +106,6 @@ other:
   - title: ping
     url: /msg-season-1/ping.html
   - title: stats
-    # url: /grafana/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/
+    url: /grafana/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/
   - title: html
     url: /html/
