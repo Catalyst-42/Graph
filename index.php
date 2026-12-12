@@ -1,17 +1,17 @@
 <?php
 
-$config = yaml_parse_file(__DIR__ . '/config.yaml');
+$configFile = __DIR__ . '/config.yaml';
 
-if (!$config) {
-    http_response_code(500);
-    exit('Invalid config');
+if (is_file($configFile)) {
+    $config = yaml_parse_file($configFile);
+} else {
+    $config = [];
 }
 
 $theme = $config['root']['theme'] ?? 'base';
 $title = $config['root']['title'] ?? 'Projects';
 
-function renderList($items)
-{
+function renderList(array $items) {
     $html = '<ul>';
 
     foreach ($items as $item) {
@@ -36,8 +36,7 @@ function renderList($items)
     return $html . '</ul>';
 }
 
-function renderAlive($urls, $items)
-{
+function renderAlive(array $urls, array $items) {
     $html = '<ul><li><span class="muted">alive</span><ul>';
 
     foreach ($urls as $url) {
@@ -54,8 +53,7 @@ function renderAlive($urls, $items)
     return $html . '</ul></li></ul>';
 }
 
-function findByUrl($items, $url)
-{
+function findByUrl(array $items, string $url) {
     foreach ($items as $item) {
         if (($item['url'] ?? null) === $url) {
             return $item;

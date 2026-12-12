@@ -1,12 +1,6 @@
 root:
-  theme: tree
   title: Tauceti
-
-alive:
-  - /canvas/
-  - /claw/
-  - /counter/
-  - /demoscene/
+  theme: tree
 
 projects:
   - title: "2026"
@@ -100,12 +94,18 @@ projects:
       - title: points
         url: /points/
 
+alive:
+  - /canvas/
+  - /claw/
+  - /counter/
+  - /demoscene/
+
 other:
-  - title: internal
-    url: /internal/
   - title: ping
     url: /msg-season-1/ping.html
-  - title: stats
-    url: /grafana/public-dashboards/4c25cd0bd4594cd0b4c032b3d50edcba/
   - title: html
     url: /html/
+  - title: flower
+    url: http://tauceti5lowrh27defk7hczwi7sv45mcii7x3yzyrzxhutocwyqlqfqd.onion/
+  - title: tauceti
+    url: https://tauceti.nhost.me/
